@@ -1,0 +1,18 @@
+services:
+  - type: worker
+    name: toptunex-bot
+    runtime: docker
+    plan: free
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: COOKIES_BASE64
+        sync: false
+      - key: COOKIES_CONTENT
+        sync: false
+      - key: MAX_FILE_SIZE_MB
+        value: "20"
+      - key: SEARCH_CACHE_TTL
+        value: "3600"
